@@ -1,4 +1,4 @@
-原文链接：https://mochazz.github.io/2019/02/06/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%85%A5%E9%97%A8%E4%B9%8B%E5%AF%BB%E6%89%BEPOP%E9%93%BE%EF%BC%88%E4%B8%80%EF%BC%89/
+原文地址：https://mochazz.github.io/2019/02/06/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%85%A5%E9%97%A8%E4%B9%8B%E5%AF%BB%E6%89%BEPOP%E9%93%BE%EF%BC%88%E4%B8%80%EF%BC%89/
 
 本文以 [**code-breaking**](https://code-breaking.com/) 中 **lumenserial** 为例，练习PHP反序列化 **POP链** 的寻找，题目地址：<https://code-breaking.com/puzzle/7/> 。
 
@@ -13,7 +13,7 @@
 
 ### 安装题目环境
 
-![](https://img-blog.csdnimg.cn/2019061211001256.png)
+![](https://img-blog.csdnimg.cn/20190615134806823.png)
 
 ### 运行题目代码
 
